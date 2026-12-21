@@ -60,4 +60,4 @@ There are no third-party runtime dependencies. The page loads `Css/styles.css` a
 
 ## Deployment
 
-The repository contains a static HTML, CSS, and JavaScript app with no build or server configuration. It can be served as static files by a static hosting provider; no deployment configuration is included in this repository.
+https://laibahaque.github.io/TO-DO-LIST/
